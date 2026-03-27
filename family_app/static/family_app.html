@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Family App 👨‍👩‍👧‍👦</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="family_app.css">
+</head>
+<body>
+
+<!-- ================================================================
+     DESKTOP LAYOUT (visible ≥ 901px via CSS)
+     ================================================================ -->
+<div class="sidebar" id="desktopSidebar">
+  <div class="sidebar-logo">👨‍👩‍👧‍👦 Family App</div>
+  <nav class="sidebar-nav">
+    <button class="snav-item active" id="sni-home" onclick="navigate('home')">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+      Home
+    </button>
+    <button class="snav-item" id="sni-chat" onclick="navigate('chat')">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      Messages
+    </button>
+    <button class="snav-item" id="sni-add-txn" onclick="navigate('add-txn')">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+      Add Payment
+    </button>
+    <button class="snav-item" id="sni-transactions" onclick="navigate('transactions')">
+      <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      Transactions
+    </button>
+    <button class="snav-item" id="sni-report" onclick="navigate('report')">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      Reports
+    </button>
+    <button class="snav-item" id="sni-profile" onclick="navigate('profile')">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Profile
+    </button>
+  </nav>
+  <div class="sidebar-footer">Rajan Family · Tamil Nadu</div>
+</div>
+
+<div class="main-area" id="desktopMain">
+  <!-- Desktop top bar -->
+  <div class="desktop-topbar" id="desktopTopbar">
+    <button class="dt-back" id="dtBack" onclick="goBack()">←</button>
+    <div style="flex:1">
+      <div class="desktop-topbar-title" id="dtTitle">👨‍👩‍👧‍👦 Family</div>
+      <div class="desktop-topbar-sub" id="dtSub">4 members · All active</div>
+    </div>
+    <button class="dt-action" id="dtAction" onclick="navigate('add-txn')">＋ Add Transaction</button>
+  </div>
+
+  <!-- Desktop content panel -->
+  <div class="content-panel" id="desktopContent">
+    <!-- screens injected here by JS -->
+  </div>
+</div>
+
+<!-- ================================================================
+     MOBILE / TABLET LAYOUT (phone frame on tablet, full on phone)
+     ================================================================ -->
+<div class="shell" id="app">
+  <!-- Status Bar -->
+  <div class="sbar">
+    <span id="clk">9:41</span>
+    <span>📶 🔋</span>
+  </div>
+
+  <!-- Header -->
+  <div class="hdr" id="hdr">
+    <button class="hdr-back" id="backBtn" onclick="goBack()">←</button>
+    <div style="flex:1">
+      <div class="hdr-title" id="hdrTitle">👨‍👩‍👧‍👦 Family</div>
+      <div class="hdr-sub" id="hdrSub">4 members · All active</div>
+    </div>
+    <button class="hdr-action" id="hdrAction" onclick="navigate('add-txn')">＋</button>
+  </div>
+
+  <!-- Content -->
+  <div class="content" id="mainContent">
+    <!-- screens rendered here for mobile -->
+  </div>
+
+  <!-- Chat input bar (mobile) -->
+  <div class="chat-input-bar" id="chatBarMobile">
+    <button class="attach-btn" onclick="sendPayMsg()">💸</button>
+    <input class="ci" type="text" id="msgInputMobile" placeholder="Type a message..." />
+    <button class="send-btn" onclick="sendMsg('mobile')">➤</button>
+  </div>
+
+  <!-- Bottom Nav -->
+  <div class="bnav">
+    <button class="ni active" onclick="navigate('home')" id="ni-home">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+      Home<div class="ni-dot"></div>
+    </button>
+    <button class="ni" onclick="navigate('chat')" id="ni-chat">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      Chat<div class="ni-dot"></div>
+    </button>
+    <button class="ni" onclick="navigate('add-txn')" id="ni-add-txn">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+      Pay<div class="ni-dot"></div>
+    </button>
+    <button class="ni" onclick="navigate('report')" id="ni-report">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      Report<div class="ni-dot"></div>
+    </button>
+    <button class="ni" onclick="navigate('profile')" id="ni-profile">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Profile<div class="ni-dot"></div>
+    </button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="family_app.js"></script>
+</body>
+</html>

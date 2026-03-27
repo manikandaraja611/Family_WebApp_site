@@ -1,0 +1,302 @@
+{
+  "members": [
+    {
+      "id": "appa",
+      "name": "Appa",
+      "role": "Father",
+      "init": "A",
+      "color": "#3D8EF0",
+      "bg": "#EBF3FF"
+    },
+    {
+      "id": "amma",
+      "name": "Amma",
+      "role": "Mother",
+      "init": "M",
+      "color": "#FF5252",
+      "bg": "#FFF0F0"
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "role": "Son",
+      "init": "N",
+      "color": "#00C897",
+      "bg": "#E6FAF5"
+    },
+    {
+      "id": "akka",
+      "name": "Akka",
+      "role": "Daughter",
+      "init": "K",
+      "color": "#7C4DFF",
+      "bg": "#F0EBFF"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "cr",
+      "amount": 11,
+      "reason": "Snacks",
+      "member": "appa",
+      "note": "",
+      "date": "2026-03-27",
+      "id": 12,
+      "time": "11:12"
+    },
+    {
+      "type": "cr",
+      "amount": 1,
+      "reason": "Snacks",
+      "member": "appa",
+      "note": "",
+      "date": "2026-03-27",
+      "id": 11,
+      "time": "11:12"
+    },
+    {
+      "id": 1,
+      "type": "cr",
+      "amount": 45000,
+      "reason": "Salary received",
+      "member": "appa",
+      "note": "March salary",
+      "date": "2026-03-27",
+      "time": "09:00"
+    },
+    {
+      "id": 2,
+      "type": "dr",
+      "amount": 3200,
+      "reason": "Groceries",
+      "member": "amma",
+      "note": "Big Bazaar",
+      "date": "2026-03-27",
+      "time": "10:30"
+    },
+    {
+      "id": 3,
+      "type": "dr",
+      "amount": 850,
+      "reason": "Petrol / Fuel",
+      "member": "anna",
+      "note": "Vehicle fuel",
+      "date": "2026-03-27",
+      "time": "11:15"
+    },
+    {
+      "id": 4,
+      "type": "cr",
+      "amount": 12000,
+      "reason": "Business income",
+      "member": "anna",
+      "note": "Freelance project",
+      "date": "2026-03-27",
+      "time": "15:00"
+    },
+    {
+      "id": 5,
+      "type": "dr",
+      "amount": 1800,
+      "reason": "Electricity bill",
+      "member": "appa",
+      "note": "TNEB March bill",
+      "date": "2026-03-27",
+      "time": "16:30"
+    },
+    {
+      "id": 6,
+      "type": "dr",
+      "amount": 500,
+      "reason": "Mobile recharge",
+      "member": "akka",
+      "note": "Airtel prepaid",
+      "date": "2026-03-27",
+      "time": "17:00"
+    },
+    {
+      "id": 7,
+      "type": "dr",
+      "amount": 2500,
+      "reason": "Doctor consultation",
+      "member": "amma",
+      "note": "Dr. Priya clinic",
+      "date": "2026-03-27",
+      "time": "10:00"
+    },
+    {
+      "id": 8,
+      "type": "cr",
+      "amount": 8000,
+      "reason": "Rental income",
+      "member": "appa",
+      "note": "Shop rent collected",
+      "date": "2026-03-27",
+      "time": "11:00"
+    },
+    {
+      "id": 9,
+      "type": "dr",
+      "amount": 1200,
+      "reason": "Restaurant / Dining",
+      "member": "anna",
+      "note": "Family dinner",
+      "date": "2026-03-27",
+      "time": "20:00"
+    },
+    {
+      "id": 10,
+      "type": "dr",
+      "amount": 400,
+      "reason": "Snacks",
+      "member": "akka",
+      "note": "Evening snacks",
+      "date": "2026-03-27",
+      "time": "17:30"
+    }
+  ],
+  "chat_messages": {
+    "group": [
+      {
+        "from": "amma",
+        "text": "Dinner ready! Come home \ud83c\udf5b",
+        "time": "7:30 PM",
+        "type": "text"
+      },
+      {
+        "from": "anna",
+        "text": "Coming Amma! 10 mins \ud83c\udfc3",
+        "time": "7:32 PM",
+        "type": "text"
+      },
+      {
+        "from": "appa",
+        "text": "Good. I'm almost there.",
+        "time": "7:35 PM",
+        "type": "text"
+      },
+      {
+        "from": "akka",
+        "text": "Can we order biryani tomorrow? \ud83d\ude04",
+        "time": "8:00 PM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "Yes! I'll order \ud83d\ude0b",
+        "time": "8:01 PM",
+        "type": "text"
+      },
+      {
+        "from": "appa",
+        "amount": 500,
+        "reason": "Pocket money",
+        "time": "8:10 PM",
+        "type": "pay",
+        "member": "appa"
+      }
+    ],
+    "appa": [
+      {
+        "from": "appa",
+        "text": "Beta, how's college going?",
+        "time": "9:00 AM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "Good Appa! Exams next week \ud83d\udcda",
+        "time": "9:05 AM",
+        "type": "text"
+      },
+      {
+        "from": "appa",
+        "amount": 2000,
+        "reason": "Exam preparation",
+        "time": "9:10 AM",
+        "type": "pay",
+        "member": "appa"
+      },
+      {
+        "from": "me",
+        "text": "Thank you Appa! \u2764\ufe0f",
+        "time": "9:11 AM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "hi",
+        "type": "text",
+        "time": "11:12 AM"
+      },
+      {
+        "from": "me",
+        "type": "pay",
+        "amount": 11,
+        "reason": "Snacks",
+        "member": "appa",
+        "time": "11:12 AM"
+      }
+    ],
+    "amma": [
+      {
+        "from": "amma",
+        "text": "Did you have lunch? \ud83c\udf71",
+        "time": "1:00 PM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "Yes Amma, ate at canteen \ud83d\ude0a",
+        "time": "1:15 PM",
+        "type": "text"
+      },
+      {
+        "from": "amma",
+        "text": "Good. Come home early today.",
+        "time": "1:16 PM",
+        "type": "text"
+      }
+    ],
+    "anna": [
+      {
+        "from": "anna",
+        "text": "Bro, can you share the WiFi password?",
+        "time": "11:00 AM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "FamilyHome@2024 \ud83d\udd11",
+        "time": "11:02 AM",
+        "type": "text"
+      },
+      {
+        "from": "anna",
+        "text": "Thanks \ud83d\udc4d",
+        "time": "11:03 AM",
+        "type": "text"
+      }
+    ],
+    "akka": [
+      {
+        "from": "akka",
+        "text": "Anna, can you help with maths? \ud83e\udd13",
+        "time": "5:00 PM",
+        "type": "text"
+      },
+      {
+        "from": "me",
+        "text": "Sure! Come to my room in 10 mins",
+        "time": "5:08 PM",
+        "type": "text"
+      },
+      {
+        "from": "akka",
+        "text": "Okay! Thanks anna \ud83d\ude4f",
+        "time": "5:09 PM",
+        "type": "text"
+      }
+    ]
+  }
+}
